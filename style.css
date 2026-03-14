@@ -1,0 +1,57 @@
+body { font-family: Georgia, 'Times New Roman', Times, serif, sans-serif ; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 20px; 
+    background-image: linear-gradient(rgb(0, 119, 167));}
+ table {
+            table-layout: fixed;
+            width: 1180px;
+            margin-bottom: 40px;
+        }
+
+
+        td {
+            width: 70px;
+            height: 70px;
+            border: 1px solid #5900ff;
+            text-align: center;
+            font-size: 9px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+              
+        .empty{border: none}
+        .simbolo { font-size: 19px;
+        font-weight: bolder; 
+        display: block; }
+        .numero { font-size: 10px;
+        display: block; text-align: left; 
+        font-weight: bolder;}
+        .nao-metal { background-color: #ffa8cc; }
+        .alcalino { background-color: #fff6c3; }
+        .alcalino-terroso { background-color: #a8d5ff; }
+        .transicao { background-color: #ffc9ef; }
+        .pos-transicao { background-color: #ffbaba; }
+        .semimetal { background-color: #e6a8ff; }
+        .halogenio { background-color: #acffdc; }
+        .gas-nobre { background-color: #c2ffaf; }
+        .lantanideo { background-color: #8bfff5; }
+        .actinideo { background-color: #719cc4; }
+        .spacer { height: 30px; }      
+        .legenda {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            width: 1170px;
+            padding: 20px;
+            border: 1px solid #33ff00;
+            background-color: #bdbdbd;
+        }
+    .legenda-item { display: flex; align-items: center; font-size: 12px; }
+        .cor-box { width: 20px; height: 20px; margin-right: 10px; border: 1px solid #ff4e4e; }
+tr{
+font: 1em sans-serif;
+font-family:Tahoma,Verdana, sans-serif,'Lucida Grande','Lucida Sans Unicode',Verdana, sans-serif;
+}
+h2{color: #00f7ff;}
